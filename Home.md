@@ -1,15 +1,15 @@
-# bastion_apple
+# bastion-apple
 
-**Documentation:** [pissmyran.github.io/bastion_apple](https://pissmyran.github.io/bastion_apple/)
+**Documentation:** [myrpisset.github.io/bastion-apple](https://myrpisset.github.io/bastion-apple/)
 
 ## Ingångar
 
 - [Dokumentation](Documentation)
-- [Repository](https://github.com/pissmyran/bastion_apple)
-- [README](https://github.com/pissmyran/bastion_apple/blob/main/README.md)
-- [Versionsstyrda docs](https://github.com/pissmyran/bastion_apple/tree/main/docs)
-- [Issues](https://github.com/pissmyran/bastion_apple/issues)
-- [Discussions](https://github.com/pissmyran/bastion_apple/discussions)
+- [Repository](https://github.com/Myrpisset/bastion-apple)
+- [README](https://github.com/Myrpisset/bastion-apple/blob/main/README.md)
+- [Versionsstyrda docs](https://github.com/Myrpisset/bastion-apple/tree/main/docs)
+- [Issues](https://github.com/Myrpisset/bastion-apple/issues)
+- [Discussions](https://github.com/Myrpisset/bastion-apple/discussions)
 
 ## Ägarskap
 
