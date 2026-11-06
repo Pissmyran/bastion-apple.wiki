@@ -5,10 +5,10 @@
 
 **Canonical**
 
-- [README](https://github.com/Myrpisset/bastion-apple/blob/main/README.md)
-- [docs/](https://github.com/Myrpisset/bastion-apple/tree/main/docs)
+- [README](https://github.com/Pissmyran/bastion-apple/blob/main/README.md)
+- [docs/](https://github.com/Pissmyran/bastion-apple/tree/main/docs)
 
 **Samarbete**
 
-- [Issues](https://github.com/Myrpisset/bastion-apple/issues)
-- [Discussions](https://github.com/Myrpisset/bastion-apple/discussions)
+- [Issues](https://github.com/Pissmyran/bastion-apple/issues)
+- [Discussions](https://github.com/Pissmyran/bastion-apple/discussions)
